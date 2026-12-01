@@ -1,6 +1,6 @@
 {
-    "version":  "0.10.27",
-    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.10.27.zip",
-    "sha256":  "770c35bd640dc27449388f7d4f0bb9a3c0105792c6d9aa1dc92a3497421d209f",
-    "notes":  "1. Aktualizace nabízí jen novější verzi, nikdy starší (chvíli po vydání mohl GitHub ještě poslat tu předchozí a editor by se vrátil zpět).\r\n2. Pomalá jízda si pamatuje přehozené výhybky: vede tudy, kudy vede žlutá čára při kladení (hra ji tak i postaví; nové řádky Switch v aktivitě, starší aktivity beze změny).\r\n3. Z volné soupravy aktivity jdou smazat i vozy pod dva; hláška o dvou vozech je pryč."
+    "version":  "0.10.28",
+    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.10.28.zip",
+    "sha256":  "bfac37de2ce382c6a402039a2ae9d975bc49f02b0f466312fe25b3b443f9569f",
+    "notes":  ""
 }
