@@ -1,6 +1,6 @@
 {
-    "version":  "0.10.32",
-    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.10.32.zip",
-    "sha256":  "47de4fdc5a84f86aa4042a1b75a27e65fc4aee0d0d4f600b3acd70c5867f3848",
-    "notes":  "1. Výsledky Posunový režim: zapnout a Posunový režim: vypnout (Icik)\r\n   - Dva nové výsledky události (na místě, časové i úlohy): vlak, který událost spustil (AI vlak, jinak vlak hráče), přejde do posunového režimu nebo z něj vyjde. V aktivitě se zapisují jako ShuntingMode ( true ) / ShuntingMode ( false ) přímo v události.\r\n   - Nabízejí se i u událostí AI vlaků (v Možnostech jsou zaškrtnuté).\r\n   Jak testovat:\r\n   - Otevři událost na místě, Přidat výsledek, vyber Posunový režim: zapnout, OK a ulož. V souboru .act je u události ShuntingMode ( true ). Po novém otevření je výsledek v seznamu.\r\n\r\n2. Zapnout a vypnout v jedné události jen jednou (Icik)\r\n   - Když má událost Posunový režim: zapnout, Přidat výsledek už nenabízí Posunový režim: vypnout (a naopak). Stejně u Koncovky: pověsit a Koncovky: sejmout. Úpravou výsledku jde přepnout na opačný.\r\n   Jak testovat:\r\n   - U události s výsledkem Koncovky: pověsit dej Přidat výsledek: Koncovky: sejmout v nabídce není.\r\n\r\n3. Hra: událost AI vlaku, který v aktivitě není (Icik)\r\n   - Posunový režim a koncovky z události s AI vlakem (ORTSTriggeringTrain), který se nenajde, se neprovedou; dřív se přenesly na vlak hráče. V OpenRailsLog.txt je varování."
+    "version":  "0.10.33",
+    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.10.33.zip",
+    "sha256":  "600d90eaee74193cb7df7609640f9abe23cee5d440e4a9d29cfbc0dee83767e7",
+    "notes":  ""
 }
