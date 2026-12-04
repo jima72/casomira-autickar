@@ -1,6 +1,6 @@
 {
-    "version":  "0.10.34",
-    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.10.34.zip",
-    "sha256":  "a1516f0dd52c6fa68aeece2379cd3b33bd17d79e389ca30f5c1c8e6bcb0812be",
-    "notes":  ""
+    "version":  "0.10.35",
+    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.10.35.zip",
+    "sha256":  "cdb9a56bf7ecfccb288cc4b6b0b6a799fb6a9b821c365228d39f7d28b1d62b5b",
+    "notes":  "1. Cesta AI vlaku, jejíž první bod neleží na koleji\r\n   - Hra takový vlak nevypustí a simulace celého provozu skončí chybou. Editor teď cestu čte stejně jako hra: v Problémech je u služby chyba, že simulátor cestu nemůže použít, a v editoru cest má chybný bod červený kroužek jako ostatní chybné body.\r\n   Jak testovat:\r\n   - Otevři aktivitu s AI vlakem, jehož cesta začíná mimo kolej (třeba po přestavbě trati). V Problémech je chyba u jeho služby; dvojklik otevře cestu a první bod je červený. Po přetažení bodu na kolej a uložení cesty simulace provozu doběhne."
 }
