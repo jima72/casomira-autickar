@@ -1,6 +1,6 @@
 {
-    "version":  "0.10.35",
-    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.10.35.zip",
-    "sha256":  "cdb9a56bf7ecfccb288cc4b6b0b6a799fb6a9b821c365228d39f7d28b1d62b5b",
-    "notes":  "1. Cesta AI vlaku, jejíž první bod neleží na koleji\r\n   - Hra takový vlak nevypustí a simulace celého provozu skončí chybou. Editor teď cestu čte stejně jako hra: v Problémech je u služby chyba, že simulátor cestu nemůže použít, a v editoru cest má chybný bod červený kroužek jako ostatní chybné body.\r\n   Jak testovat:\r\n   - Otevři aktivitu s AI vlakem, jehož cesta začíná mimo kolej (třeba po přestavbě trati). V Problémech je chyba u jeho služby; dvojklik otevře cestu a první bod je červený. Po přetažení bodu na kolej a uložení cesty simulace provozu doběhne."
+    "version":  "0.10.36",
+    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.10.36.zip",
+    "sha256":  "33c750abf8c10fd5cdf906ef66403b9e807d8649cbf08f88a4a2bbe723301fd8",
+    "notes":  "1. Cesta po výhybkách dojede až na konec koleje\r\n   - Cesta, které se nepoložil konec, jela po výhybkách nejvýš 50 km a pak skončila uprostřed trati. Teď dojede až tam, kde kolej končí (zarážedlo, konec trati).\r\n   Jak testovat:\r\n   - Polož novou cestu od začátku dlouhé trati (třeba Břeclav) bez konce. Konec je na konci koleje, ne po 50 km.\r\n\r\n2. Dokumenty pro strojvedoucího ve vlastním okně\r\n   - V panelu Hráč je místo seznamu dokumentů tlačítko Dokumenty pro strojvedoucího; okno má seznam a tlačítka Přidat, Přejmenovat, Odebrat, Nahoru, Dolů, Otevřít a Zavřít. Vedle je tlačítko Stuhy stanic, popisek o stuhách nad ním zmizel.\r\n   Jak testovat:\r\n   - V panelu Hráč klikni na Dokumenty pro strojvedoucího, přidej PDF a zavři okno. Po uložení je dokument v .act v ORTSDriverDocuments; po novém otevření okna je v seznamu."
 }
