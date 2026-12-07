@@ -1,6 +1,6 @@
 {
-    "version":  "0.10.36",
-    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.10.36.zip",
-    "sha256":  "33c750abf8c10fd5cdf906ef66403b9e807d8649cbf08f88a4a2bbe723301fd8",
-    "notes":  "1. Cesta po výhybkách dojede až na konec koleje\r\n   - Cesta, které se nepoložil konec, jela po výhybkách nejvýš 50 km a pak skončila uprostřed trati. Teď dojede až tam, kde kolej končí (zarážedlo, konec trati).\r\n   Jak testovat:\r\n   - Polož novou cestu od začátku dlouhé trati (třeba Břeclav) bez konce. Konec je na konci koleje, ne po 50 km.\r\n\r\n2. Dokumenty pro strojvedoucího ve vlastním okně\r\n   - V panelu Hráč je místo seznamu dokumentů tlačítko Dokumenty pro strojvedoucího; okno má seznam a tlačítka Přidat, Přejmenovat, Odebrat, Nahoru, Dolů, Otevřít a Zavřít. Vedle je tlačítko Stuhy stanic, popisek o stuhách nad ním zmizel.\r\n   Jak testovat:\r\n   - V panelu Hráč klikni na Dokumenty pro strojvedoucího, přidej PDF a zavři okno. Po uložení je dokument v .act v ORTSDriverDocuments; po novém otevření okna je v seznamu."
+    "version":  "0.10.37",
+    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.10.37.zip",
+    "sha256":  "4f959a377f491d1b54e4427b42b77973984cae364b7746c1a99ab14422b28d04",
+    "notes":  "1. Čísla vozů odstavených souprav\r\n   - Na mapě má každý vůz odstavené soupravy popisek číslo soupravy-UiD vozu (název vozu), např. 32856-0 (csd_Uae). Číslo se nemění při přesunu, výměně ani odebrání vozů.\r\n   - Seznam vozů v úloze (Připojit vozy, Dovézt vlak na místo …) má sloupce Vůz (číslo), Umístění vozu a Název (jen název vozu).\r\n   Jak testovat:\r\n   - Zapni Popisky vozů LC: u vozů je číslo a název. Otevři úlohu s vozy: čísla v seznamu jsou stejná jako na mapě.\r\n\r\n2. Umístění vozů v úloze sedí\r\n   - Editor bral u vozu popis místa od vozu před ním, názvy kolejí byly posunuté o jeden. Teď má každý vůz svůj.\r\n   Jak testovat:\r\n   - Otevři úlohu s vozy z různých kolejí: umístění odpovídá tomu, co je v .act za každým vozem.\r\n\r\n3. Pryč je varování o cestujících u prvku trati, který není nástupištěm."
 }
