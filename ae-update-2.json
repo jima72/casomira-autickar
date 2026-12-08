@@ -1,6 +1,6 @@
 {
-    "version":  "0.10.37",
-    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.10.37.zip",
-    "sha256":  "4f959a377f491d1b54e4427b42b77973984cae364b7746c1a99ab14422b28d04",
-    "notes":  "1. Čísla vozů odstavených souprav\r\n   - Na mapě má každý vůz odstavené soupravy popisek číslo soupravy-UiD vozu (název vozu), např. 32856-0 (csd_Uae). Číslo se nemění při přesunu, výměně ani odebrání vozů.\r\n   - Seznam vozů v úloze (Připojit vozy, Dovézt vlak na místo …) má sloupce Vůz (číslo), Umístění vozu a Název (jen název vozu).\r\n   Jak testovat:\r\n   - Zapni Popisky vozů LC: u vozů je číslo a název. Otevři úlohu s vozy: čísla v seznamu jsou stejná jako na mapě.\r\n\r\n2. Umístění vozů v úloze sedí\r\n   - Editor bral u vozu popis místa od vozu před ním, názvy kolejí byly posunuté o jeden. Teď má každý vůz svůj.\r\n   Jak testovat:\r\n   - Otevři úlohu s vozy z různých kolejí: umístění odpovídá tomu, co je v .act za každým vozem.\r\n\r\n3. Pryč je varování o cestujících u prvku trati, který není nástupištěm."
+    "version":  "0.10.38",
+    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.10.38.zip",
+    "sha256":  "71747a2052878772846844356adc682d471570f0a96ea28ac3482a70d4298e56",
+    "notes":  ""
 }
