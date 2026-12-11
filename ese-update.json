@@ -1,6 +1,6 @@
 {
-    "version":  "0.1.9",
-    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ElectricalSupplyEditor-0.1.9.zip",
-    "sha256":  "a43b6c16269ba4513fb8148d7bfdcafecdadb3babf42f724fb143429d3707bb3",
-    "notes":  "1. Problémy: výluka pro jeden směr, kterou ukončuje podmíněný marker protisměru, se už nehlásí jako neúplná."
+    "version":  "0.1.10",
+    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ElectricalSupplyEditor-0.1.10.zip",
+    "sha256":  "64d1a06afe82f98e3ec3f6a10bd05a57a12a1947147847bb3a1e84b900332aad",
+    "notes":  "1. Změna trati: soubor si pamatuje, kde každý marker leží ve světě, a otisk kolejí trati. Když autor trati koleje změní, editor markery při otevření znovu položí na kolej tam, kde byly (jednosměrné si případně otočí směr); které kolej nenajdou, jsou na mapě v červeném kroužku a v Problémech - přetáhněte je na kolej, nebo je smažte, a uložte.\r\n2. Hra soubor uložený pro jinou verzi kolejí nepoužije (napětí by neseděla) a čte XML trati, dokud ho editor znovu neuloží.\r\n3. Starší soubory: po otevření je stačí jednou uložit, aby si místa markerů zapamatovaly."
 }
