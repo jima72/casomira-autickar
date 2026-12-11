@@ -1,6 +1,6 @@
 {
-    "version":  "0.1.10",
-    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ElectricalSupplyEditor-0.1.10.zip",
-    "sha256":  "64d1a06afe82f98e3ec3f6a10bd05a57a12a1947147847bb3a1e84b900332aad",
-    "notes":  "1. Změna trati: soubor si pamatuje, kde každý marker leží ve světě, a otisk kolejí trati. Když autor trati koleje změní, editor markery při otevření znovu položí na kolej tam, kde byly (jednosměrné si případně otočí směr); které kolej nenajdou, jsou na mapě v červeném kroužku a v Problémech - přetáhněte je na kolej, nebo je smažte, a uložte.\r\n2. Hra soubor uložený pro jinou verzi kolejí nepoužije (napětí by neseděla) a čte XML trati, dokud ho editor znovu neuloží.\r\n3. Starší soubory: po otevření je stačí jednou uložit, aby si místa markerů zapamatovaly."
+    "version":  "0.1.11",
+    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ElectricalSupplyEditor-0.1.11.zip",
+    "sha256":  "ac86f0008f83d09aaf23ce779814be4de1f7ee134fe99547d515f28daa5ee351",
+    "notes":  "1. Trať je vedoucí: co v souboru nesedí s tratí, editor nepoužije ani nenakreslí a ukáže jako chybu - markery na kolejích, které trať nemá, cedule sběrače, které autor trati odstranil, posunul nebo nově přidal, ručně přiřazené cedule, které už ve scenérii nejsou. Uložení soubor srovná s tratí.\r\n2. Tyto chyby jsou na mapě v tlustém červeném kroužku s popiskem, co je tam špatně, a v Problémech červeně. Dokud nějaké jsou, barvy vedení zblednou, aby byly hned vidět.\r\n3. Nové cedule ve scenérii: po otevření trati editor zkontroluje world soubory (poprvé všechny, potom jen změněné); mezitím ukazuje průběh a mapa je zašedlá.\r\n4. Tenčí čáry napětí kolejí při oddálení, koleje stanice se už neslévají.\r\n5. Po otevření trati se už nezobrazuje okno se zprávou; co je potřeba uložit, ukazuje hvězdička v titulku."
 }
