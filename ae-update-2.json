@@ -1,6 +1,6 @@
 {
-    "version":  "0.10.39",
-    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.10.39.zip",
-    "sha256":  "467cee518106e1286b6edbbbce2d6f4ea45a6133c4be93240a1d97e01cc9fe6e",
-    "notes":  "1. Výměna vozu nemění čísla vozů\r\n   - Vůz vložený do soupravy místo odebraného dostane číslo odebraného vozu (např. 32859-0 zůstane 32859-0); čísla ostatních vozů se nemění. Platí v editoru souprav z AE, v samostatném editoru souprav i u souprav v souborech. Události vázané na číslo vozu tak dál sedí.\r\n   Jak testovat:\r\n   - U odstavené soupravy otevři Editor souprav, odeber vůz a na jeho místo dej jiný, ulož. Na mapě má nový vůz stejné číslo jako ten původní."
+    "version":  "0.10.40",
+    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.10.40.zip",
+    "sha256":  "fe85c6e19147ed8f95cf0e8db61b6be122fa7c069806dcaf1a9c2e759703bd3e",
+    "notes":  ""
 }
