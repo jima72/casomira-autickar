@@ -1,6 +1,6 @@
 {
-    "version":  "0.10.40",
-    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.10.40.zip",
-    "sha256":  "fe85c6e19147ed8f95cf0e8db61b6be122fa7c069806dcaf1a9c2e759703bd3e",
-    "notes":  ""
+    "version":  "0.10.41",
+    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.10.41.zip",
+    "sha256":  "8d082460a0c3610f29801ae516026dd8bdb31713d24b54d55af692197051df03",
+    "notes":  "1. Namlouvání zpráv\r\n   - Nová nabídka Nástroje - Hlasy pro zprávy: seznam hlasů (Jirka, Lili) a přidání vlastního hlasu z nahrávky WAV.\r\n   - V události je u zprávy tlačítko Namluvit zprávu...: zprávu přečte vybraný hlas, uloží ji do ACTIVITY_SOUND trati (.opus) a událost ji přehraje.\r\n   - Hlasový model je ve složce Tts hry; když chybí, editor to při namlouvání napíše.\r\n   Jak testovat:\r\n   - Otevři událost se zprávou, klikni na Namluvit zprávu..., vyber hlas, ulož a ve hře se zpráva při události ozve.\r\n\r\n2. Mluvený posunovač ve stavědle\r\n   - Nový výsledek události Mluvený posunovač ve stavědle: zapnout/vypnout (pokyny vysílačkou, bez postavy na stupátku).\r\n   Jak testovat:\r\n   - Přidej ho do události, ulož a ve hře posunovač při události mluví ze stavědla.\r\n\r\n3. Vedení cesty\r\n   - Novou cestu začneš pravým tlačítkem na koleji a volbou Umístit výchozí bod trasy, jako v editoru MSTS; levé tlačítko už cestu nezačíná (náhodné kliknutí spouštělo vedení cesty).\r\n   - Cesta podél přestavených výhybek skončí nejvýš po 20 km nebo 120 výhybkách; na kruhové a velké trati se editor už nezasekne na Vedu cestu. Dál se dá prodloužit přesunutím konce.\r\n   - Když úprava cesty trvá přes 20 s, editor se zeptá, jestli dál čekat; když ne, cesta zůstane, jak byla.\r\n   Jak testovat:\r\n   - Na kruhové trati veď cestu podél výhybek: editor ji dovede a nezasekne se."
 }
