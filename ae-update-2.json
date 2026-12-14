@@ -1,6 +1,6 @@
 {
-    "version":  "0.11.1",
-    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.11.1.zip",
-    "sha256":  "8809032804d078510b9976737ad49ab39aba7b5f7cf61f12f23ef4e16ebc32f9",
-    "notes":  "1. Prostředí zvuku u namluvené zprávy\r\n   - V okně Namluvit zprávu se dá vybrat, kde a čím zpráva zní: stará analogová vysílačka (VS 47), digitální vysílačka (GSM-R), ruční radiostanice (posunovač venku), telefon, rozhlas v nádražní hale, palubní rozhlas ve vlaku, hlas v kabině, hlas zdálky venku a slabý signál s výpadky.\r\n   Jak testovat:\r\n   - Namluv zprávu jednou jako digitální vysílačku a jednou jako rozhlas v hale a poslechni si rozdíl ve hře.\r\n\r\n2. Úklid namluvených zpráv\r\n   - Při uložení aktivity jdou namluvené zprávy, které už žádná její událost nepřehrává, do Koše i s textem; editor napíše, kolik jich bylo. Zprávu, kterou přehrává jiná aktivita trati, nechá.\r\n   Jak testovat:\r\n   - Smaž událost s namluvenou zprávou a ulož aktivitu: soubor Hlaseni_….opus je v Koši.\r\n\r\n3. Vzhled\r\n   - Zaškrtávací políčka mají v tmavém motivu tmavý rámeček (dřív bílý).\r\n   - Všechna okna editoru mají ikonu Open Rails CZ-SK."
+    "version":  "0.11.2",
+    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.11.2.zip",
+    "sha256":  "9036715b7c14deddc6f58a4e13873407b36086f4abdb0d3fee0f452cd8f632bd",
+    "notes":  "1. Hlasitost namluvené zprávy ve hře\r\n   - V okně Namluvit zprávu se nastavuje Hlasitost ve hře pro celou zprávu; hlasitější zprávu je lépe slyšet mimo kabinu.\r\n   Jak testovat:\r\n   - Namluv zprávu s vyšší hlasitostí a ve hře ji poslechni z kabiny i zvenku.\r\n\r\n2. Namluvená zpráva bez zobrazeného textu\r\n   - U zprávy události je volba Nezobrazovat ve hře, jen přehrát namluvenou nahrávku: hra pak zprávu jen přehraje.\r\n   - Namluvenou zprávu jde upravit i u události, která textovou zprávu nemá. Když text nahrávky není uložený, editor požádá o jeho nové napsání.\r\n   Jak testovat:\r\n   - Zaškrtni Nezobrazovat ve hře u namluvené zprávy, ulož a ve hře se zpráva jen ozve, bez okna s textem."
 }
