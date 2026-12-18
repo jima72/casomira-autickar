@@ -1,6 +1,6 @@
 {
-    "version":  "0.11.2",
-    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.11.2.zip",
-    "sha256":  "9036715b7c14deddc6f58a4e13873407b36086f4abdb0d3fee0f452cd8f632bd",
-    "notes":  "1. Hlasitost namluvené zprávy ve hře\r\n   - V okně Namluvit zprávu se nastavuje Hlasitost ve hře pro celou zprávu; hlasitější zprávu je lépe slyšet mimo kabinu.\r\n   Jak testovat:\r\n   - Namluv zprávu s vyšší hlasitostí a ve hře ji poslechni z kabiny i zvenku.\r\n\r\n2. Namluvená zpráva bez zobrazeného textu\r\n   - U zprávy události je volba Nezobrazovat ve hře, jen přehrát namluvenou nahrávku: hra pak zprávu jen přehraje.\r\n   - Namluvenou zprávu jde upravit i u události, která textovou zprávu nemá. Když text nahrávky není uložený, editor požádá o jeho nové napsání.\r\n   Jak testovat:\r\n   - Zaškrtni Nezobrazovat ve hře u namluvené zprávy, ulož a ve hře se zpráva jen ozve, bez okna s textem."
+    "version":  "0.11.3",
+    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.11.3.zip",
+    "sha256":  "e62b11ccc87ab07b7d65fcf2a0630a6e337e66cddcb6abe1e7ba47ea0c863a08",
+    "notes":  "1. Editor souprav se méně ptá\r\n   - Uložení soupravy rovnou přepíše její soubor; dotaz „Přepsat …? Změnu dostanou i ostatní aktivity…“ už nevyskočí. Změna se projeví ve všech aktivitách, které soupravu používají.\r\n   - Chybějící vůz nahrazený jiným se rovnou nahradí ve všech soupravách, kde chybí; dotaz „Stejný vůz chybí i v dalších soupravách…“ už nevyskočí.\r\n   Jak testovat:\r\n   - Nahraď chybějící vůz, který chybí i v jiných soupravách, a ulož: v ostatních soupravách je nahrazený taky, bez dotazu."
 }
