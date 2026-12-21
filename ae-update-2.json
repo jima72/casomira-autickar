@@ -1,6 +1,6 @@
 {
-    "version":  "0.11.5",
-    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.11.5.zip",
-    "sha256":  "8502312c3cae5857beae91c57f77e95caf37f2c49b3763cb844840b16fc11ae6",
-    "notes":  "1. Lokální opar v aktivitě\r\n   - Pravým tlačítkem na mapě (i mimo kolej, třeba nad rybníkem nebo v údolí) je nová volba Umístit lokální opar. V okně Nový lokální opar se nastaví poloměr oblasti, hustota, výška nad zemí a výška (tloušťka) oparu a volba Vždy (bez ohledu na počasí a denní dobu); bez ní je opar jen za počasí pro mlhu.\r\n   - Opar je na mapě jako kružnice s popisem Opar; přesouvá se tažením za střed nebo okraj, nebo volbou Přesunout lokální opar sem.\r\n   Jak testovat:\r\n   - Umísti lokální opar s volbou Vždy, ulož a ve hře v té oblasti leží opar, ke kraji slábne."
+    "version":  "0.11.6",
+    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.11.6.zip",
+    "sha256":  "436668465a9076d0c9753f0048fcff87dfceb2fb22e2eedff875aa25e37173d7",
+    "notes":  "1. Interaktivní objekty v aktivitě\r\n   - Pravým tlačítkem na mapě je nová volba Umístit objekt. V okně Nový objekt se vybere model trati (s hledáním a 3D náhledem), natočení (i Natočit podél koleje) a poloha. Tlačítkem Importovat model… se dá přidat vlastní model .s: zabalí se i s texturami do ACTIVITY_OBJECTS trati a šíří se s aktivitou.\r\n   - Objekt je ve hře jen v této aktivitě. Může být na začátku skrytý nebo otevřený (animace na konci).\r\n   - Události mají nové výsledky Ukázat objekt, Skrýt objekt, Otevřít objekt a Zavřít objekt (podle jména objektu). Volbou Přidat událost u objektu vznikne událost s okruhem kolem objektu, i s podmínkou Rychleji než.\r\n   - Objekt může být překážka na koleji: vlak, který se jí dotkne, do ní narazí; nastavuje se dosah, hmotnost a co se stane při nárazu.\r\n   - Objekt se na mapě přesouvá tažením nebo volbou Přesunout objekt sem.\r\n   Jak testovat:\r\n   - Umísti objekt jako překážku na kolej, ulož a ve hře do něj vlak narazí.\r\n   - Umísti skrytý objekt a událost, která ho ukáže: ve hře se objeví, až událost přijde."
 }
