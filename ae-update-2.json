@@ -1,6 +1,6 @@
 {
-    "version":  "0.11.4",
-    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.11.4.zip",
-    "sha256":  "4aed77bbcd258b470673766211da8aea4ec84f896fa07bb3daef4e3726b31472",
-    "notes":  "1. Název nové události podle koleje\r\n   - Událost dostane název koleje jen tehdy, když leží přímo na pojmenované koleji (nebo nástupišti) mezi jejími konci. Jinde dostane název Místo0, Místo1 a dál; dřív se vzal název sousední koleje do 8 m.\r\n   Jak testovat:\r\n   - Umísti událost na kolej vedle pojmenované koleje: dostane název Místo0. Na pojmenované koleji dostane její název."
+    "version":  "0.11.5",
+    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.11.5.zip",
+    "sha256":  "8502312c3cae5857beae91c57f77e95caf37f2c49b3763cb844840b16fc11ae6",
+    "notes":  "1. Lokální opar v aktivitě\r\n   - Pravým tlačítkem na mapě (i mimo kolej, třeba nad rybníkem nebo v údolí) je nová volba Umístit lokální opar. V okně Nový lokální opar se nastaví poloměr oblasti, hustota, výška nad zemí a výška (tloušťka) oparu a volba Vždy (bez ohledu na počasí a denní dobu); bez ní je opar jen za počasí pro mlhu.\r\n   - Opar je na mapě jako kružnice s popisem Opar; přesouvá se tažením za střed nebo okraj, nebo volbou Přesunout lokální opar sem.\r\n   Jak testovat:\r\n   - Umísti lokální opar s volbou Vždy, ulož a ve hře v té oblasti leží opar, ke kraji slábne."
 }
