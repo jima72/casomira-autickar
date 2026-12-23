@@ -1,6 +1,6 @@
 {
-    "version":  "0.1.11",
-    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ElectricalSupplyEditor-0.1.11.zip",
-    "sha256":  "ac86f0008f83d09aaf23ce779814be4de1f7ee134fe99547d515f28daa5ee351",
-    "notes":  "1. Trať je vedoucí: co v souboru nesedí s tratí, editor nepoužije ani nenakreslí a ukáže jako chybu - markery na kolejích, které trať nemá, cedule sběrače, které autor trati odstranil, posunul nebo nově přidal, ručně přiřazené cedule, které už ve scenérii nejsou. Uložení soubor srovná s tratí.\r\n2. Tyto chyby jsou na mapě v tlustém červeném kroužku s popiskem, co je tam špatně, a v Problémech červeně. Dokud nějaké jsou, barvy vedení zblednou, aby byly hned vidět.\r\n3. Nové cedule ve scenérii: po otevření trati editor zkontroluje world soubory (poprvé všechny, potom jen změněné); mezitím ukazuje průběh a mapa je zašedlá.\r\n4. Tenčí čáry napětí kolejí při oddálení, koleje stanice se už neslévají.\r\n5. Po otevření trati se už nezobrazuje okno se zprávou; co je potřeba uložit, ukazuje hvězdička v titulku."
+    "version":  "3.0.0",
+    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ElectricalSupplyEditor-3.0.0.zip",
+    "sha256":  "185ff49a9c113c667bcae8eb416ff0baaae7f7a584c8cc1eb99dda0c0d0bcf5e",
+    "notes":  "1. První ostrá verze editoru napájení\r\n   - Číslo verze přechází z 0.1.11 rovnou na 3.0.0, stejně jako u Editoru aktivit. V editoru samotném se od 0.1.11 nic nezměnilo."
 }
