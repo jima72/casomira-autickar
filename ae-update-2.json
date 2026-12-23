@@ -1,6 +1,6 @@
 {
-    "version":  "0.11.8",
-    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-0.11.8.zip",
-    "sha256":  "12360cf251a150b2a40e203f91365d08f91e060b747cfacdda53b61e857dfc84",
-    "notes":  "1. Porucha přejezdu v aktivitě\r\n   - Přejezdy trati jsou na mapě jako nová vrstva Přejezdy.\r\n   - Pravým tlačítkem na přejezdu se nastaví Porucha přejezdu: nedává výstrahu, nebo Hlášená porucha přejezdu: závory a světla fungují. Dalším kliknutím na zaškrtnutou volbu se porucha zruší. Platí jen v této aktivitě a pro všechny koleje přejezdu.\r\n   - U přejezdu s poruchou jde zapnout nebo vypnout Zpráva hráči 1 km před přejezdy s poruchou (celá aktivita). Bez změny je zapnutá.\r\n   - Kontrola aktivity upozorní na přejezd s poruchou, který už v trati není, a nabídne ho odebrat.\r\n   Jak testovat:\r\n   - Nastav přejezdu před vlakem hráče poruchu bez výstrahy, ulož a dojeď k němu: 1 km předem přijde zpráva a přejezd nedává výstrahu."
+    "version":  "3.0.0",
+    "url":  "https://raw.githubusercontent.com/jima72/casomira-autickar/main/ActivityEditor-3.0.0.zip",
+    "sha256":  "e3adf91c25b260953285fa8c333b69ecbbed9fc3fbdcbaa2b5de088a86ee6c81",
+    "notes":  "1. První ostrá verze Editoru aktivit\r\n   - Číslo verze přechází z 0.11.8 rovnou na 3.0.0.\r\n\r\n2. Posun začátku trasy nezahodí její část\r\n   - Trasa, která jede po stejných kolejích víckrát nebo má úvratě, se po posunu začátku mohla napojit až na pozdější průjezd a všechno před ním zmizelo. Nový začátek se teď napojí před první úvratí nebo čekacím bodem; dál v trase jen tehdy, když tam jinak cesta nevede.\r\n   Jak testovat:\r\n   - Otevři trasu s úvratěmi a posuň začátek o kousek po stejné koleji: úvratě i čekací body zůstanou."
 }
