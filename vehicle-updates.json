@@ -1,0 +1,2704 @@
+{
+    "packages":  [
+                     {
+                         "id":  "cdc363-5-display",
+                         "name":  "ČDC 363.5 - nový displej",
+                         "version":  "1.0",
+                         "notes":  "Nový hlavní displej lokomotivy a první verze displeje ETCS. Kliknutím na displej ho zvětšíš.",
+                         "needs":  1,
+                         "files":  [
+                                       {
+                                           "path":  "cdc_363-503_hk/cdc_363503_hk.eng",
+                                           "sha256":  "276b5d0743c43e8ec179d50a9d393cb8526b513be0e5d2761d3df34f7c7d4574",
+                                           "size":  91464,
+                                           "vehicle":  true,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "cdc_363-529_hk/cdc_363529_hk.eng",
+                                           "sha256":  "5f7aa64f0139db8e88d7684ee67907aefaf78c1356e309d2aef89c2a3c2114a8",
+                                           "size":  91464,
+                                           "vehicle":  true,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "common.inc/ARR/363-5xx-ARR.inc",
+                                           "sha256":  "978921e2c1eb17b3bf5128778a99e5d4621933e0cfc3968672cac3e7a47329db",
+                                           "size":  1096,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Battery.ace",
+                                           "sha256":  "47b188d08f7c1419fe679936f7e5f2e572a0b1ab796fced15ab9ae860dfbd38e",
+                                           "size":  79795,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab363-5.cvf",
+                                           "sha256":  "32c12c24d55be51e66bb2a6b072fd3bf38e63527647da04bfd0dbfc61c57911d",
+                                           "size":  62114,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab363-5_25kV.cvf",
+                                           "sha256":  "a4f32f4e0609e6082f01d15badebcc7c0b05fa7f976ad814b984d0dde8764465",
+                                           "size":  41468,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab363-5_25kV_rv.cvf",
+                                           "sha256":  "fcbd55043deb224ac569287a95f065a370f42328b2dce41953e564b68ef7d2fb",
+                                           "size":  41514,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab363-5_3kV.cvf",
+                                           "sha256":  "19f82da7f651c9d8cd7676814db0c3d11fb524b1c4912fe92ae8f3c1c8037577",
+                                           "size":  41490,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab363-5_3kV_rv.cvf",
+                                           "sha256":  "10217a55a15ffad8d37091f3fd3367a7516e0b1efefe87280116a11cae61a4f3",
+                                           "size":  41536,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab363-5_N.cvf",
+                                           "sha256":  "5994d3838679d60f50e6fd604b7d830ec6776de7ae1eae721a0f6028e15e1852",
+                                           "size":  19776,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab363-5_N_rv.cvf",
+                                           "sha256":  "314754ebaf4275a4cd425eb0bb04d06865cb5676fcc24cd3590ed7aca9af52e7",
+                                           "size":  17452,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab363-5_rv.cvf",
+                                           "sha256":  "d90e221c79c4321b9d246ffb75b76976fc85d0324c70b05b6a670151afa65686",
+                                           "size":  62130,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_bdelost.ace",
+                                           "sha256":  "afffe90b2b4bfcc23d93810e3acf152502811795afda1baff27ada2375595e46",
+                                           "size":  33583,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_BP.ace",
+                                           "sha256":  "c232ce4a7bf0ac4840a96496a4bf6ec7035a4192c691c7859a207f9de9305698",
+                                           "size":  2221160,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_BSE.ace",
+                                           "sha256":  "080197fb2957f8e506627763e6c5275bc9b028d694d8e335c90990c4261fa7ae",
+                                           "size":  2436454,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_disp-graf1.ace",
+                                           "sha256":  "b1bbd5dc4b02ddda5844bd1a62c72d8d38fdedef9d90df186ab10cfd08795f82",
+                                           "size":  105,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_displej_graf1.ace",
+                                           "sha256":  "db547e61d35c6a4c4036176406cc827b70a65d72ae5a207060094c17d537fda6",
+                                           "size":  150,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_displej_graf2.ace",
+                                           "sha256":  "3876aa579e630ff6e5fef204adb963c4892cfdb4451ff75821375be16b8ed42f",
+                                           "size":  134,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_displej_graf_volty.ace",
+                                           "sha256":  "09207c1a987e0fd6bf8fe395ce7838b85d17b1950f891018613797afa6b98029",
+                                           "size":  51373,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_disp_HV-AC.ace",
+                                           "sha256":  "9e36c7927c9370bd912ce558638c9b29fc75bcb916f55889ef10ebcbc02aa1a7",
+                                           "size":  7032,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_disp_HV-DC.ace",
+                                           "sha256":  "73e843e0bdaa96c2c1c56c88293331e2aa8966efdd10927012f8735c9ed8d716",
+                                           "size":  7032,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_disp_ind_HV_25kV.ace",
+                                           "sha256":  "6f8584f0cbbfb53a44ad1c8c4fb07cdaa0dd6af26d0720dd80c6a470049f7172",
+                                           "size":  7760,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_disp_ind_HV_3kV.ace",
+                                           "sha256":  "c5a6a0f84a7fa7f0752c0bba281177e90d99e8b076194130d6f151fa6afaa444",
+                                           "size":  7760,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_disp_maskaPTaFT.ace",
+                                           "sha256":  "1500347687ce1cf31916cb52ed3f63d20b3424f5de53540b52a322b85aa83d46",
+                                           "size":  16235,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_disp_maskaVaA-25kV.ace",
+                                           "sha256":  "234792f0a135bbcd0e07bcfadb1fc3cb089c4d8bec307148c5776e9ed8009e9c",
+                                           "size":  19520,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_disp_maskaVaA-3kV.ace",
+                                           "sha256":  "2c368d90a8af0deecfebd160aca86da0ee7b8732d143b855160e2fc81adf3db3",
+                                           "size":  19520,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_disp_nap-0.ace",
+                                           "sha256":  "1d6ccce77550793b47a00d76a24d2539969b4f17577348d561942d94e1ef1766",
+                                           "size":  768,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_disp_nap-1.ace",
+                                           "sha256":  "9f6247087954987ea25788fd5392646737bbc5e7340dad94b7c8357f7592136c",
+                                           "size":  768,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_disp_NE-25kV.ace",
+                                           "sha256":  "ce80592e6f69e264abf88408501241b38bd8a20f5be89f00a569e531eb9577af",
+                                           "size":  804,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_disp_NE-3kV.ace",
+                                           "sha256":  "fb5050ee72516638b4c577fdb84a1c395a9d7ca676e1f9cdb77b98bda79371cc",
+                                           "size":  804,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_disp_NE.ace",
+                                           "sha256":  "057cdbedfef949ce942bbe22edeea419d23ed9f9e238e13f419863d264881064",
+                                           "size":  804,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_disp_rychlomer.ace",
+                                           "sha256":  "58535af94222e956390714374905a9a5b6a0ef8648548cc9fc7876ea28532e2c",
+                                           "size":  432910,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_disp_sklz.ace",
+                                           "sha256":  "e2c69ab7fa74b43a6ea6d8eb060386bc400668480b414ee7e061d24f177b75df",
+                                           "size":  1200,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_disp_smer.ace",
+                                           "sha256":  "6034b86a1a099ba7a2a834d135122d600e9538fc863f7d957d73cf3570ff1b48",
+                                           "size":  1884,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_disp_zberace.ace",
+                                           "sha256":  "523152c2db1050c0d5c29079e0e52c917db5d4f5b6c1f34a4280deea9398cd37",
+                                           "size":  2424,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_FRONT-25kV.ace",
+                                           "sha256":  "6a3191cce8d42240dd92dc5119acbe4ef07459d0433f80c670f03083216321e9",
+                                           "size":  8558168,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_FRONT-3kV.ace",
+                                           "sha256":  "1046f287e14d22da97589cb08028930db6f91ddc275bb0e9be155448938e81d1",
+                                           "size":  8558168,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_FRONT-BatteryOff.ace",
+                                           "sha256":  "0a2adb7eeaa869e3bfbeabfe24da782fe8115f50b8419cb79d02819bf994fae6",
+                                           "size":  1845034,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_FRONT.ace",
+                                           "sha256":  "2d9fa73415025ad5f74ab841e7342d6d8cbe8452e972f4e2d052e5940f44ca43",
+                                           "size":  2949570,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_FRONT_N_DC.ace",
+                                           "sha256":  "d1235be9ee4258e788342f25851c9b27bccd7bf69fbe7e4ddd2ed95293ef7fbc",
+                                           "size":  8558168,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_FRONT_N_DC_OLD.ace",
+                                           "sha256":  "7c2c0696fac5dac90a0d8e3d2b1e8ac52006708c370dda7bfa1111a8a9d5497e",
+                                           "size":  25238164,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_houkacka.ace",
+                                           "sha256":  "2b99973098292309886365b08ad9bb7385b41e52faf5b02c3992ebdc62be35a0",
+                                           "size":  51348,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_hukacka.ace",
+                                           "sha256":  "3ae2045bcd0ce1970e9f5cd30dab8b31850eadb3f05d3faaa7fca6869b524566",
+                                           "size":  10778,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_HV-AC.ace",
+                                           "sha256":  "3dda4936e423e433a6c0936cf0c02858c72c163135963b2e0cafb13319236711",
+                                           "size":  49310,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_HV-DC.ace",
+                                           "sha256":  "9c0f5f6517ddf72ab64276a2590fe585f549ec09f206b62fd48aae6c9cf012a4",
+                                           "size":  49310,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_HV-STOP.ace",
+                                           "sha256":  "9a252665682a3ef637f47246bbc806ce8d6e91fb4df0ad5d440722b9df83c0b1",
+                                           "size":  17153,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_HV.ace",
+                                           "sha256":  "a54c2ae4b5ca358125b032be4f8535c5fe24781d827525667bfdc259307ba41f",
+                                           "size":  54608,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_HV_AC.ace",
+                                           "sha256":  "c8e37dfa34b3d4b75f3ade6f784075b73c9142c363938b6c71dbf60de3503001",
+                                           "size":  145768,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_HV_DC.ace",
+                                           "sha256":  "88fe52c54a9921941a4965b5670e0689099e5ea898fc4cf254d51122afcdc328",
+                                           "size":  145768,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_klavesnicaARR.ace",
+                                           "sha256":  "158b0f5722aa5fb1d148716939ed48353b19ce183582242ecbda4ef18a865956",
+                                           "size":  185795,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_kompresor.ace",
+                                           "sha256":  "c0d9863e564bc90d1f1cfa898c5697fe4481c4ed27a8fce41f7aa33c0ec3bc08",
+                                           "size":  33736,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_kompresorPK.ace",
+                                           "sha256":  "a407c00ecc0c430b3aa3f4dae9686f29b3a905151c02f9203993506b68010aa4",
+                                           "size":  40301,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_Kontroler-MPC.ace",
+                                           "sha256":  "d32e2806ad2d94d8b10e10f62fb397a798a4de483fa22d0e4499584b2b2f7552",
+                                           "size":  128233,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_kontroler.ace",
+                                           "sha256":  "de17c35871799c07cb8804ae12676d53bc716836c7b7884dc9472083ed50ebda",
+                                           "size":  422022,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_LEFT.ace",
+                                           "sha256":  "4194d9b54df1e426980e28d7858de8290308d2356ace2523e30c8916350e384c",
+                                           "size":  8558168,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mano-951-1.ace",
+                                           "sha256":  "daa59cc88075daba6db0ae7eb6ebd670410ac5c1ad11d1572b5af3d89134cf12",
+                                           "size":  3615,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mano-952-1.ace",
+                                           "sha256":  "5651946ab7fd6a0558c0efec539d7f9e976e29779d10289846f67d7c7d051929",
+                                           "size":  3953,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mano.ace",
+                                           "sha256":  "bf0c46a755950225a424957c8cf6542be68593c4f880b58b97284b7074dbefe2",
+                                           "size":  3844,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_man_cerna.ace",
+                                           "sha256":  "8c2cf78167febaebcf40c35bca75a17a14eb5a10d1f3111945ae6d9338ea9b8f",
+                                           "size":  297068,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_man_cervena.ace",
+                                           "sha256":  "174fcfe1351b953dec32e8358a7c545bf523a4ffa7f6f7f26e645d553ac304a0",
+                                           "size":  297068,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel-OnOff-TCS.ace",
+                                           "sha256":  "5e3345655b96b3efd25776df9520ae721d223389ae3629eaf5862226cafbc444",
+                                           "size":  22388,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel-rezim-maska-TCS.ace",
+                                           "sha256":  "2a22fd1afc5a76f5364186847956d61b5979b3e5f3ad74d8501d1efe638da27f",
+                                           "size":  17321,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel-rezim-TCS.ace",
+                                           "sha256":  "1f732eced452da99b1a0173d45718bdff7eae15e04ffd5cd97912580e80d8508",
+                                           "size":  17321,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel_alertspeed-TCS.ace",
+                                           "sha256":  "ac046236d27bfd570fca673b3245335c47f2127375f19772c341728def5e1a65",
+                                           "size":  8837,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel_LED75-TCS.ace",
+                                           "sha256":  "eb703ed062c2a1573abbb1373752a6ae9ff52e7d176189eb629f5d7bea5cd3b4",
+                                           "size":  4028,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel_NO_LED.ace",
+                                           "sha256":  "aaeea05855eb4a2d8d373b8b71837dcfec6831f97033910e2cefa5ccd62a1311",
+                                           "size":  118513,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel_NO_LED_50.ace",
+                                           "sha256":  "59df31f3e5d6c30dcadbb5eb86a060aac1c0777acabf0227425224ce18dbae9d",
+                                           "size":  236158,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel_NO_LED_75-TCS.ace",
+                                           "sha256":  "bb20e31ca9b7bab083b1153d6c268783666ee18e164811d261f397b31a2120f9",
+                                           "size":  118513,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel_NO_LED_75.ace",
+                                           "sha256":  "d58844befb4e49caea500a119975c5b88ef8a8f1e978d57f77fb422553fa8990",
+                                           "size":  236158,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel_NO_LED_maska.ace",
+                                           "sha256":  "bfddfb4b00a906c4945a5cfa21ec220f262a6c3bd01250f270a9ef5659def569",
+                                           "size":  860,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel_nz.ace",
+                                           "sha256":  "f9e85fe8c997b8625fa0d01cbab0c185c3c7d469c07d80ee1bb7de919b456c03",
+                                           "size":  1769,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel_rychlost.ace",
+                                           "sha256":  "876edc672762c2267359ff806580a4d95dfd89b0e2519d9ca7306ebd72edd77a",
+                                           "size":  6260,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel_rychlost_100.ace",
+                                           "sha256":  "b1a4cf0e7a3f9bc500efae39c69a4cea70460841f97b325563c3c5671e7e2b8c",
+                                           "size":  25080,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel_rychlost_120.ace",
+                                           "sha256":  "bf3c59c6aab8946f4260429e6bc03cc1482e57952c161dd1eb263bc640470eb6",
+                                           "size":  25080,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel_rychlost_bp100.ace",
+                                           "sha256":  "69f24343c02e75f2c3946fe28304dc1a581bb881632e740945f67f5cb58df60b",
+                                           "size":  8837,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel_rychlost_bp120.ace",
+                                           "sha256":  "1bb96a64143b9f21bd17aeedecbe6f24785411877ed49a3ee978286f7703ea21",
+                                           "size":  8837,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel_rychlost_NZ-1.ace",
+                                           "sha256":  "dda87244fd60da1b2614c2a2789f7ce004bb0adf49e944b0061882226e59fa31",
+                                           "size":  8837,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel_rychlost_NZ1.ace",
+                                           "sha256":  "7251b01000758eed9eaaeb2dd3b8091933e9aad0fdf5afe2905f55e416dc580c",
+                                           "size":  8837,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel_smer_ST1.ace",
+                                           "sha256":  "e30b9fc7a2a26eb7aeabd2bc82f8eef43d348cd37a9182a9b2ac5c11a447b40b",
+                                           "size":  13079,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_mirel_smer_ST2.ace",
+                                           "sha256":  "2e404aed7d4ac983b20ae468e9dac8a7d1cce0ffcc466d803d9285ef93187ad7",
+                                           "size":  13079,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_NO-modre.ace",
+                                           "sha256":  "a0620d349b4d291d045b5df487663448444a1a6b60c7fad2ddffce1fd45d50a6",
+                                           "size":  12359,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_NO.ace",
+                                           "sha256":  "611a3cac2fc98c370d4dd89825515111b58307a2cd6554dba950ea56861527ec",
+                                           "size":  43496,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_NO_bp.ace",
+                                           "sha256":  "4437d73900c4eb2f704575e32415adec2981928f5354633bb3ae590984a9a4b1",
+                                           "size":  11196,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_NO_modre.ace",
+                                           "sha256":  "5cf518faed1a47543baab41f5a988c606a4df186c69e811745a3a28c1b13cfee",
+                                           "size":  2824,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_OBE-IC7p.ace",
+                                           "sha256":  "080197fb2957f8e506627763e6c5275bc9b028d694d8e335c90990c4261fa7ae",
+                                           "size":  2436454,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_OBE.ace",
+                                           "sha256":  "3128b11bcd6aac5406996cc0fa3d5eff5211440fa7a44eda0472d5e13ddb60d9",
+                                           "size":  2088568,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_piesok.ace",
+                                           "sha256":  "8d7b8e56478338f7c7d958dfd1ef529389ebfc3ff374cd9e17b115756ed6671d",
+                                           "size":  17490,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_pistala.ace",
+                                           "sha256":  "0b54d1da665333f662e54f87a03bcc2d818c79dcfc6558897d719bab7555bbf2",
+                                           "size":  10778,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_pozicka.ace",
+                                           "sha256":  "aab8e4cea17c78fb95b773a400df2116a0a4cb02eaa3fa2a50fde0215446c537",
+                                           "size":  72684,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_prepinac-HV.ace",
+                                           "sha256":  "a54c2ae4b5ca358125b032be4f8535c5fe24781d827525667bfdc259307ba41f",
+                                           "size":  54608,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_prepinac-kompresorPK.ace",
+                                           "sha256":  "a407c00ecc0c430b3aa3f4dae9686f29b3a905151c02f9203993506b68010aa4",
+                                           "size":  40301,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_prepinac-reflektor.ace",
+                                           "sha256":  "1b7719150d88e135d3dfa6ba80d808d5059248e2b043c0f301c0639c1136edaf",
+                                           "size":  50368,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_prepinac-rezimJazdy.ace",
+                                           "sha256":  "f5e2184aaf0d19a2196f57fe43f3c56716aae93c512ddef825c40c4e6b563738",
+                                           "size":  35272,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_prepinac-riadenie.ace",
+                                           "sha256":  "fbd6cbcf66e02e6f2c9ed18b859c404b3700e2b3f14064c10b6e9735167e6e14",
+                                           "size":  17024,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_prepinac-stierace.ace",
+                                           "sha256":  "4d015208de78c9346e566a160bd10de5363f032a3c965c0867a4cb2c7ae6cbf6",
+                                           "size":  19013,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_prepinac-volbaVlaku.ace",
+                                           "sha256":  "99b24558b91ef8234088574a76a1e16bbd0b0911d2ab6a547c5fc598ff1f396b",
+                                           "size":  15923,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_prepinac-zberace.ace",
+                                           "sha256":  "7706cf5dd5a68c2d6559de0a02919ba8e1b5bf8c94c4f350962ddc2a80c53751",
+                                           "size":  67000,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_prietok.ace",
+                                           "sha256":  "abf39452d1c4ad1df41a8a8b59344a6e58c2d3d169a5200797d197ae93292278",
+                                           "size":  9389,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_prietokN.ace",
+                                           "sha256":  "a378a134ed93e8c30cc42e5559b8b883cc5effbc4874599754d48a54a9b42480",
+                                           "size":  171750,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_prietok_odlesk.ace",
+                                           "sha256":  "f1bf0c24750d19e4194f0b4204f5ba40a1fc84cd319eecb15e9d3122c2519d4c",
+                                           "size":  671288,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_prutok.ace",
+                                           "sha256":  "7c22f52a4d456377f23983842367d97c4548c494ea6c2150be995dfdc9599e6d",
+                                           "size":  102989,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_reflektor.ace",
+                                           "sha256":  "1b7719150d88e135d3dfa6ba80d808d5059248e2b043c0f301c0639c1136edaf",
+                                           "size":  50368,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_riadenie.ace",
+                                           "sha256":  "186fbdc44f95ab9ee609d6873dc9dd48f53bae6a83a45257c0502eaff70a7378",
+                                           "size":  61218,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_RIGHT.ace",
+                                           "sha256":  "11d040ae5cedf506021fa750440ea2c5564fe97ef600a737e886b0b8534bb6f4",
+                                           "size":  8558168,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_roleta_L.ace",
+                                           "sha256":  "4eefe99b586a0e6902d03a6f9411adb4180581f6944c804dd3b4bead9e5a5723",
+                                           "size":  41803,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_rychlomer.ace",
+                                           "sha256":  "9744d77229c3fc7eb34b21f4c6a8e21625556824bf9fdf153547d2979fdcbd51",
+                                           "size":  698,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_smer.ace",
+                                           "sha256":  "0e4ceb790f94c314e7ae759cd7a9fe40740fc1a635e614b1790c17bcc655d67a",
+                                           "size":  136288,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_svetlo-kabina.ace",
+                                           "sha256":  "15903272acf5ea87a32c13f82ed26e50f0db752902b107a2ae9fd493bbf9249b",
+                                           "size":  90224,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_TL-hukacka.ace",
+                                           "sha256":  "d0147af8a466748fa57d500ed2bd17a575121dd770c37965ae0a4e6fba6ec898",
+                                           "size":  11480,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_TL-OL2.ace",
+                                           "sha256":  "06efe8bf74348094a3ba1dcfea84a4346485418bcb29b6d4dddf6a5dd640c906",
+                                           "size":  7048,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_TL-piesok.ace",
+                                           "sha256":  "8d11c4cb7c56295233eaa78d534c9bd188f806809fc875ab90a56c482c2d6a80",
+                                           "size":  11018,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_TL-pistala.ace",
+                                           "sha256":  "a610ca9a26c0dd0210821ff4199c6d070432bb36e0f1287d603b6926444ceb20",
+                                           "size":  11480,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_transparent-button.ace",
+                                           "sha256":  "550fde055b291489e88135792e9de168335a1d8b0266e27d23e691aec8d215b8",
+                                           "size":  544,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_WIPERS-L.ace",
+                                           "sha256":  "88e840fd26bdfb890ee48c9f04dede400d3ca39a01b90ba587c2d6760a4aa826",
+                                           "size":  103851,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_WIPERS-R.ace",
+                                           "sha256":  "481e21bf0f49be08c63c63a1927f0db4855d17b74131750600db3026d042b83c",
+                                           "size":  521881,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_zaver.ace",
+                                           "sha256":  "9c43d8c519a36ae96ba79d774ff476fdb6dd006a673990b6642c874b15ca366d",
+                                           "size":  9389,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_zaverN.ace",
+                                           "sha256":  "c0c8190eee48d76ef5c3b30b61b1431053b02a8546ecbf3e18deb698bd308f30",
+                                           "size":  171755,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_zaver_odlesk.ace",
+                                           "sha256":  "6adb71433a5afef39899040d88a4c3fcfb12672b6331ba54ff5934f04e12fc10",
+                                           "size":  671288,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/cab_363cdc_zberace.ace",
+                                           "sha256":  "7706cf5dd5a68c2d6559de0a02919ba8e1b5bf8c94c4f350962ddc2a80c53751",
+                                           "size":  67000,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Displays_QuickGuide.txt",
+                                           "sha256":  "aa2dcc8c132ebac812aeee263a8981b3f9fe94b612163a3a439716bc9c7100fd",
+                                           "size":  3373,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/README.txt",
+                                           "sha256":  "5aaf9077fc1466c12d55a9f9d6bbceac5ad379089cadb703860179e09ae51f8f",
+                                           "size":  1929,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/rychlomer.ace",
+                                           "sha256":  "1100d553bc04b47c1817a90eeacc341906664908dd96c6afcc9b851fe58864cc",
+                                           "size":  7564,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/SplashScreen.ace",
+                                           "sha256":  "89b96a9b5563cace4671c27d0d6af21153c8e88554a1c41313b0f7304e39457c",
+                                           "size":  131674,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Test-kontroler.ace",
+                                           "sha256":  "95a424335a9ee002bdc3986b7abcdd05f65c28fe2a7f170b2c568755c5540bc6",
+                                           "size":  826741,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_bdelost.ace",
+                                           "sha256":  "268297bddbdc51f355b3cfce325a7a71f0b65f35d0108bbbb015e2951de16bcf",
+                                           "size":  33583,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_BP.ace",
+                                           "sha256":  "2bfe63d2866994f85a4bcbeb9d387cb0e48cbe0d0943911226b88b717d070a9f",
+                                           "size":  2221160,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_BSE.ace",
+                                           "sha256":  "2894da548f396a3fc84abc522207b4512c6d7ecba2b881899d9ae2addd649baf",
+                                           "size":  2436454,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_FRONT-BatteryOff.ace",
+                                           "sha256":  "18e23e6d9f70e88cc2f69c8a8034b201bea3db595f09fa6f101825046709eb1d",
+                                           "size":  637548,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_FRONT.ace",
+                                           "sha256":  "b26e4ca1f7373821982bcc66da6dec759a3f0f1200e276403d03ba9fab1628fa",
+                                           "size":  1201171,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_HV-STOP.ace",
+                                           "sha256":  "234b2e9d80d2e2d67245118e3057385b909124aa316fd7f7e807d5492b42e66e",
+                                           "size":  3653,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_klavesnicaARR.ace",
+                                           "sha256":  "2dde3f44140476592427e80f5741a0a3a59ab077efb73fa216e188f1b3e9970a",
+                                           "size":  113188,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_Kontroler-MPC.ace",
+                                           "sha256":  "088c426e3947a953ce18c19c4a36040d8d35ca0f36780355b2eb1ec1e349d805",
+                                           "size":  59617,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_mano-951-1.ace",
+                                           "sha256":  "4ef32b9fdc03f5f3f1171abb4c5f5cfdcde90ed2b68668315596ef4c347f8c1d",
+                                           "size":  2604,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_mano-952-1.ace",
+                                           "sha256":  "64d84f773478d0333b43dd26ef4efba2bdff966be5e8780793383356decbde79",
+                                           "size":  2782,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_man_cerna.ace",
+                                           "sha256":  "d8326571ebf444b72a96fbbe3cbc7df00dccd296dd717a430de6452badd35cee",
+                                           "size":  297068,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_man_cervena.ace",
+                                           "sha256":  "952b40619e8f547145b637a70cae0735285effdce8458666d35140dea8ad874f",
+                                           "size":  297068,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_NO.ace",
+                                           "sha256":  "5ac4e80937f29d44f787c55fae6f3d5f48fc5a6d5989496206ac72814381127d",
+                                           "size":  6098,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_NO_bp.ace",
+                                           "sha256":  "e1cf127853af6d176f55730c93f20916537b87372ed48734d75328b29e18ffe8",
+                                           "size":  2291,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_NO_modre.ace",
+                                           "sha256":  "8e125e25e255435f7008ba89077da663f802e7c3b5ba67bca6a2e8932ff9a246",
+                                           "size":  1048,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_prepinac-HV.ace",
+                                           "sha256":  "67f2b166cfe808a036baf126e78da77fb36f63b7b13cb3f9199ebea8b22a5665",
+                                           "size":  8378,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_prepinac-kompresorPK.ace",
+                                           "sha256":  "3651c94f0d228c05eb39537a4d69b3922e9fcf70d57f2610ac227a6593827d2a",
+                                           "size":  8887,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_prepinac-reflektor.ace",
+                                           "sha256":  "5dbaeb8a2a51871610cf4775b253ac39a9327e4839edbb252a5b41319e418379",
+                                           "size":  8991,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_prepinac-rezimJazdy.ace",
+                                           "sha256":  "92328c274ef1281c345d520041727b28975d8f074645f43849d10cb8f8dfe847",
+                                           "size":  6663,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_prepinac-riadenie.ace",
+                                           "sha256":  "a4aa4882f421134407acbeba0bf768d49a1e8e9cd4f64531aaa51824ce15b3da",
+                                           "size":  4268,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_prepinac-stierace.ace",
+                                           "sha256":  "8c1a361b6dc79b7499648acd7f6e9e92865be09b4469ca327b18a95ecc14a88e",
+                                           "size":  5466,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_prepinac-volbaVlaku.ace",
+                                           "sha256":  "28d01f4fc313ea42825629ef206e585f91f968a87f9674e826693f990fa42bff",
+                                           "size":  4891,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_prepinac-zberace.ace",
+                                           "sha256":  "7ac5e631605d0c747c7e21ba3def053afb31f6642e757085d76ed61414f0c074",
+                                           "size":  10550,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_prietokN.ace",
+                                           "sha256":  "b460c0ca8d096f9748802cb4cc33802c8347b2467041298b589009c1ee84ad6a",
+                                           "size":  135651,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_roleta_L.ace",
+                                           "sha256":  "7c6aa11b6c6d32f79b2597ec3aef801290e10df5bbb275854eddef64d190ed53",
+                                           "size":  13585,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_smer.ace",
+                                           "sha256":  "5cbdd2a2948ea552430d1c8214bcc8c11d1440a439d446242a40887984e78130",
+                                           "size":  24600,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_TCZ-Splash.ace",
+                                           "sha256":  "f5618eb2aca57460f83615ede97f0af75ed953bb854212dabbbcd678e652ee35",
+                                           "size":  17212,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_TL-hukacka.ace",
+                                           "sha256":  "f94933ecc5f8d5f24b6a2c338279c75f02c62943b2236123f927f2fc46fd9608",
+                                           "size":  3264,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_TL-OL2.ace",
+                                           "sha256":  "b1cf664f263d6e37fe010faad7a04164f7e5a0e121a433ab7a9ec70ce1250bde",
+                                           "size":  3924,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_TL-piesok.ace",
+                                           "sha256":  "0fc41613838f823cb386d264091ef17bfd476f60519bb43e4f48ac0646eb013c",
+                                           "size":  3902,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_TL-pistala.ace",
+                                           "sha256":  "e1dea56bfe0316840f78247859d0e77b0c69c8615288c574da04914249608592",
+                                           "size":  3141,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_WIPERS-L.ace",
+                                           "sha256":  "2745b22d5aad08dc2026808834f115528db9a90c15fd03dd4ba594d7e27d1008",
+                                           "size":  79300,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_WIPERS-R.ace",
+                                           "sha256":  "0b753d3b90009ff5803e9c0cab8866d3497880313ef2903cc0a4cf83dec7b384",
+                                           "size":  484266,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CABLIGHT/cab_363cdc_zaverN.ace",
+                                           "sha256":  "0ee4613ca5154b1bdb51f81e542560d14566a4580dd189cf8bed0cb4f898ce1a",
+                                           "size":  136244,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CVF bez TCS klasicke OR/cab363-5_25kV.cvf",
+                                           "sha256":  "5af32dd879c61e62be2b3b8850d5e31fdef1e4ac28c2764173eaab090f70dd87",
+                                           "size":  37806,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CVF bez TCS klasicke OR/cab363-5_25kV_rv.cvf",
+                                           "sha256":  "19953b137b74202feb8ff74bb7c46a8dc36ed783b7185401bc2cf655e4115cff",
+                                           "size":  37852,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CVF bez TCS klasicke OR/cab363-5_3kV.cvf",
+                                           "sha256":  "290e5d4f832e9fd0bff65ecb4395d186a3cafb2a30c595c302f1d0ce3eb1cfca",
+                                           "size":  37828,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/CVF bez TCS klasicke OR/cab363-5_3kV_rv.cvf",
+                                           "sha256":  "b94b5b0a1e5cc5eb7e9276628d48b01cc40286ecc509f505ff14d846f5fa75bb",
+                                           "size":  37874,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/ARR_needleSpeed.ace",
+                                           "sha256":  "c3dfb893b778d6d450c0c7a168d99e71d4fe18740c409435a151c14e7903792e",
+                                           "size":  29332,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/dlzkaVlaku-Fialova.ace",
+                                           "sha256":  "f0e7eb54f8e5fcb45f40fa653d26075410e3909587bea220e453824790aea728",
+                                           "size":  364,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/dlzkaVlaku-maska.ace",
+                                           "sha256":  "f2243b921e7207a5b59796eb0528eefa6c7c8832949b5cf0617f462957596d69",
+                                           "size":  2138,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/dlzkaVlaku-stlpec.ace",
+                                           "sha256":  "df984a66f39de3f86bd6076cd09d01bc5d6f32faa2969832ece317f3385a018b",
+                                           "size":  423,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/grafy_DC.ace",
+                                           "sha256":  "9ed140318049662d63c5797c3568bd5b6488a027a882ff8954ff782b987fe2d4",
+                                           "size":  18018,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/grafy_trolejAC-DC.ace",
+                                           "sha256":  "f1f9a2262c5a910ad86a7005807505042ddc2e5b9be1ca66afb7478f0dd83b51",
+                                           "size":  19786,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/HV-indikacia.ace",
+                                           "sha256":  "ca60092eeee313d089c055606bd8b45f23c15f69c2eb2b1c9a6480da9efb06de",
+                                           "size":  2073,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IconBackground.ace",
+                                           "sha256":  "17d6e23429618ba508e2c4abe701f169c874a5b0d3e4454796c1d02702c7c8cb",
+                                           "size":  313,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IconBlack.ace",
+                                           "sha256":  "7b107195f1ea42b9092e4f1decb8cc09df71905bdaf6adeed6f5692c7a7b04a9",
+                                           "size":  250,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/iconSmer-blokovanie.ace",
+                                           "sha256":  "ca54d54df7a64a7005c6430aa812b20881734c5a88f9f58677cdbf372e7e7a7e",
+                                           "size":  738,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IconTopeni.ace",
+                                           "sha256":  "da7ef243e4045f7c19fdb4c815a94719532d32c96887240643f4f79858435b33",
+                                           "size":  2180,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonaBrakeOnOff2.ace",
+                                           "sha256":  "2386cd0080cce6a64baa5993070385220ca0c143ffb22457afdb001f278164e4",
+                                           "size":  3277,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonaHV.ace",
+                                           "sha256":  "d99ba4915a01da0f482d1003ded480cc8d0d42957009dd6d251cfae19652a0bd",
+                                           "size":  1122,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonakN_smer.ace",
+                                           "sha256":  "369ce1e6df4170dd54b363749c3870cbd1b1130680bbd79c88241069fd8b8fd7",
+                                           "size":  869,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonakN_zberaceMaska.ace",
+                                           "sha256":  "aecc42f9b9930cd5a59ca1e4802fabbaea18ff7e9d709053a0058377e2ca3c11",
+                                           "size":  931,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonaLinkStykac.ace",
+                                           "sha256":  "42d7607a20d95c0f340770dd892d0fdb142ce361387f5b17f9c2bafc80c93d70",
+                                           "size":  1410,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonaManualBraking.ace",
+                                           "sha256":  "383c09f8cc9d2d5730a09afa8e493cee7d8c35a913ab8e44d097d69db5013a3d",
+                                           "size":  2902,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonaMAS.ace",
+                                           "sha256":  "823aa5f8965b0ccdef0f36d69816a82ffc72955b53a02490cd69aeb88d466c43",
+                                           "size":  483,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonaNapatie.ace",
+                                           "sha256":  "ce8ea09a79a171fbcc86e9b91b73a19535db3a630986383120c3b60bbf107ad9",
+                                           "size":  1222,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonaNapatieHV.ace",
+                                           "sha256":  "86c10ae16397d2c07bcc26c8c1ba7b90272a92fad62a8cec090e7610da14cc7f",
+                                           "size":  1376,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonaNapatieVN.ace",
+                                           "sha256":  "94a5caeb2196f9e2d832dc10ac1ed24a5b8573ce6b9379036285eec87e5b8fb1",
+                                           "size":  1273,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonaParking.ace",
+                                           "sha256":  "8586b991f4cef473fc1e847e47408dcb03da3e2d3815c35c162a4ef51edfcad4",
+                                           "size":  2824,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonaPaxCargo.ace",
+                                           "sha256":  "1c405e5421f69c205e7a84fdd2f16a9bf8280cef1288fc75c189aa3956516b10",
+                                           "size":  918,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonaSmer-old.ace",
+                                           "sha256":  "f0dd5d6a04070325ca5c6266a24b4da92565d8613550e44903b85205fd4416af",
+                                           "size":  1052,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonaSmer.ace",
+                                           "sha256":  "ce6397e9ef93fcccfb767b9dca3732cbfb728ec7bb7a39c492638d27e0f58f5e",
+                                           "size":  1997,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonaTopeni.ace",
+                                           "sha256":  "e988d9c125123c75f541786d085a3716dd9f6f1276c8a4e048d20d785a3722fe",
+                                           "size":  953,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonaTrolejVN.ace",
+                                           "sha256":  "19addc235234bc332d190bdbda8a11a57a04c2d781bb8daff7986e05ef1a6aaf",
+                                           "size":  1139,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonaTrolejVN2.ace",
+                                           "sha256":  "90932b11ef85259f324f0114777f1fc27568e2ee6364b5314a3373363da04ccd",
+                                           "size":  1126,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonaVybeh.ace",
+                                           "sha256":  "9f47dacd010308e4dd12d0da3de802b5731bab8a595bb61a4691da1ca0019a59",
+                                           "size":  1644,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonaZakladniObrazovka.ace",
+                                           "sha256":  "9ca59149b55219103a09ee46c910c6b3445e75faae26d083b9e4b5bb2edcc7b4",
+                                           "size":  1371,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/IkonaZberace.ace",
+                                           "sha256":  "b7e5d6b1dee0615a48507de0dd68204ebbc21a469643c0a2dce0d53d9897b676",
+                                           "size":  2314,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/indikacia_sklz.ace",
+                                           "sha256":  "e2c69ab7fa74b43a6ea6d8eb060386bc400668480b414ee7e061d24f177b75df",
+                                           "size":  1200,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/LinkStyk-indikacia.ace",
+                                           "sha256":  "d3095c935d8aebc7ab75775f2a22caa5e8f2edb19645163ea0c3e69d7946b6e7",
+                                           "size":  2144,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/napatie-indikacia-maska.ace",
+                                           "sha256":  "ee4e51336d26661d73c30c714f0bb1f7d2b79c7ab979b7a4a5718526ab0d0808",
+                                           "size":  761,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/napatie-indikacia-maska2.ace",
+                                           "sha256":  "066291c01ade7ba36257241a0e9fb7f5d2bc2c1ed74149c8025356c822c2c989",
+                                           "size":  745,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/napatie-indikacia.ace",
+                                           "sha256":  "df9627a57cd25ff7d5ea015a6036fca89ae80639409f25be62b885c7d7dfccf9",
+                                           "size":  2415,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/NarodniVolba.ace",
+                                           "sha256":  "2e32a0e492295971ffc59a2203e908279c24410ebdb7be735e8ddaed0f2e3ef1",
+                                           "size":  24347,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/NarodniVolba.inc",
+                                           "sha256":  "6621a8ddeede1ba75dde70e451225dbfad4595f0ac5e89685b661be17a6d0e65",
+                                           "size":  329,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/ramecek.ace",
+                                           "sha256":  "003cf2fd4e02e38a9924554fff2ab3d0038b0cab5c4be8e5b80cb68fb4af3767",
+                                           "size":  629375,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/rychlomer.ace",
+                                           "sha256":  "b7835afc3131b09972ae77f40b5edb39cdbbe390af56bf89ffd1ca7d8bf1587d",
+                                           "size":  121004,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/solid.ace",
+                                           "sha256":  "b1bbd5dc4b02ddda5844bd1a62c72d8d38fdedef9d90df186ab10cfd08795f82",
+                                           "size":  105,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/SplashScreenNEW.ace",
+                                           "sha256":  "47f5a94c757f8e2cfb52b12ad4089a80701020ecfe05369907ba3af1db558144",
+                                           "size":  881634,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/TCZ-Splash.ace",
+                                           "sha256":  "2b62827edf6f5a48da67131601b8a82bd951bf216b4788f6b72ad63784f10529",
+                                           "size":  18786,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/zakladnaObrazovka.ace",
+                                           "sha256":  "69f2b113055745c647daf7ce3dd50f7a0887bacf9e158fb983cc23aabddf8da9",
+                                           "size":  35828,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/display/ZakladnaObrazovka.inc",
+                                           "sha256":  "3557bae322ba4c4162e90517f016bfb3d7d919584b1d6ba50f5d0945253598fa",
+                                           "size":  37595,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/MIREL-50_75.ace",
+                                           "sha256":  "e41d74b82d9239876c1a01e7e420df11e97af56517fe8b3d1619efca01907e72",
+                                           "size":  376052,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/MIREL-M.ace",
+                                           "sha256":  "f9a25b24810cb204c854e3f76a25badea5df2a01ac1e9e27c544749ccac3554c",
+                                           "size":  201449,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/MIREL-RedArrow.ace",
+                                           "sha256":  "113f9736872d7849ab923a56fcf226f172e3abc98e1b46170c5cabfcc4cfecd4",
+                                           "size":  199018,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/MIREL-TEST1.ace",
+                                           "sha256":  "fd6fda4b3a75c63c90da80ee1ff136189c7cb5ba58b13e4f63eb120840b5d678",
+                                           "size":  1859,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/MIREL-TEST2.ace",
+                                           "sha256":  "7689ac73a6cc1827ec2a2c9071bfea5a909b084abaa8b11d6058dcfc4dfff7d2",
+                                           "size":  1859,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/MIREL-TEST3.ace",
+                                           "sha256":  "af34eee421fa3ac1fa72033318eb25b3f68ce3416a87a4a8df860c2c4e45ee62",
+                                           "size":  1859,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/MIREL-TEST4.ace",
+                                           "sha256":  "6b992bc1249374c0a6c3de40879f8b9e89892f48cbb18e88f94f50e8102c0377",
+                                           "size":  1859,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/MIREL-TEST5.ace",
+                                           "sha256":  "a84154232f3f57352baad0298d49d4bffa3eb7031dfad5d0caaacbef999a49d6",
+                                           "size":  1860,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/MIREL-TEST6.ace",
+                                           "sha256":  "b282e55ff24b302f06a544a27c5b3ba250abbed08648c57c08fa6a1b46a0d48d",
+                                           "size":  1859,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/MIREL-TEST7.ace",
+                                           "sha256":  "bf0d40c1e88eaa01a326d6deae7a7e248049ea1b4971294d528f9e71b8c0d9e1",
+                                           "size":  1859,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/overspeed.ace",
+                                           "sha256":  "ba53033e045d2df1e59c9a8738058a9e3d3453de6bc4fc04f04e0b8594b9e19f",
+                                           "size":  1851,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/CABLIGHT/MIREL-TEST1.ace",
+                                           "sha256":  "bb694e12dc25d122c673b87f18b9eb176afb33e88aa8307f621130221524c859",
+                                           "size":  1045,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/CABLIGHT/MIREL-TEST2.ace",
+                                           "sha256":  "1de394aacc0f20e8d3fda21e4b0d891191537347e6dcfadc027c49446d59d1fa",
+                                           "size":  1044,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/CABLIGHT/MIREL-TEST3.ace",
+                                           "sha256":  "88b86cffac24cbe57c1f99c66ede57a9caba5b8d71d968d1c8e36ab7e35225e9",
+                                           "size":  1044,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/CABLIGHT/MIREL-TEST4.ace",
+                                           "sha256":  "dc828fd8e0d13276122f5a04855d02397de20028f1a15e56e9b4713f854d1129",
+                                           "size":  1043,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/CABLIGHT/MIREL-TEST5.ace",
+                                           "sha256":  "e67abcfcd88bafd60b90e29e5ef979597c989880f0b902e5090f7e5b5152c9e1",
+                                           "size":  1044,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/CABLIGHT/MIREL-TEST6.ace",
+                                           "sha256":  "f4ed137918f982546e6022d80bafd76e79a60ddfe0778e9a8d283218ea64a6c6",
+                                           "size":  1043,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/CABLIGHT/MIREL-TEST7.ace",
+                                           "sha256":  "5c9b8cbc8d7fd4fe39b0e25a0474844e9a48cca80a4b541fb8a520825d17a166",
+                                           "size":  1042,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/CABLIGHT/overspeed.ace",
+                                           "sha256":  "18d12886cbc862bdc10ab7c08478486a1e4b15cb8dfce5445a9b6ba1ecd63c00",
+                                           "size":  1036,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/NIGHT/MIREL-TEST1.ace",
+                                           "sha256":  "047ccfb3713536dce506130a8cbd3c5606c5940a502e2c1d969ee362faa1cc4b",
+                                           "size":  706,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/NIGHT/MIREL-TEST2.ace",
+                                           "sha256":  "f66a2e3046016606f38f94050c04b0212ab26f71fb4bc221fd2c53d6b6fbf8cd",
+                                           "size":  704,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/NIGHT/MIREL-TEST3.ace",
+                                           "sha256":  "d25ebea4b109591934442dfb47e2ff17fea5f5d1cbee33a72365236608e5687b",
+                                           "size":  708,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/NIGHT/MIREL-TEST4.ace",
+                                           "sha256":  "6db85a0c8278ba579b90785b37cc0fc284e2629801528c6412a8236c5cea6a49",
+                                           "size":  706,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/NIGHT/MIREL-TEST5.ace",
+                                           "sha256":  "a55ab9323df9315c4332766743904f7b33f63e064019433518036d7ea54fbe64",
+                                           "size":  706,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/NIGHT/MIREL-TEST6.ace",
+                                           "sha256":  "dea22bbcdc837e5b227e193f057cab160cf198e1f203b4106a886371642ee877",
+                                           "size":  706,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/NIGHT/MIREL-TEST7.ace",
+                                           "sha256":  "a0452840e30e18064d2025f4c59593f5f9346ae32fd8e04a96b72646773d4fcc",
+                                           "size":  704,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/MIREL/NIGHT/overspeed.ace",
+                                           "sha256":  "33f7346492fec04f343b4fd1d60e2362f2fa472a930593342a0874fe242e5210",
+                                           "size":  701,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_bdelost.ace",
+                                           "sha256":  "268297bddbdc51f355b3cfce325a7a71f0b65f35d0108bbbb015e2951de16bcf",
+                                           "size":  33583,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_BP.ace",
+                                           "sha256":  "2bfe63d2866994f85a4bcbeb9d387cb0e48cbe0d0943911226b88b717d070a9f",
+                                           "size":  2221160,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_BSE.ace",
+                                           "sha256":  "2894da548f396a3fc84abc522207b4512c6d7ecba2b881899d9ae2addd649baf",
+                                           "size":  2436454,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_FRONT-25kV.ace",
+                                           "sha256":  "9f665f78e37c64496d81fcc65515cfbffc9ce6015b0e756af5bdf6c998fadfc5",
+                                           "size":  8558168,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_FRONT-3kV.ace",
+                                           "sha256":  "49ca02072cdc629a35b08331508fe57e5266dede57437a85ea620bd1b97cc1c4",
+                                           "size":  8558168,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_FRONT-BatteryOff.ace",
+                                           "sha256":  "18e23e6d9f70e88cc2f69c8a8034b201bea3db595f09fa6f101825046709eb1d",
+                                           "size":  637548,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_FRONT.ace",
+                                           "sha256":  "7bcc7287bbebf7ee115bf81fa5538146fe5c21e5d7e9824682507c461979ab9d",
+                                           "size":  1082270,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_hukacka.ace",
+                                           "sha256":  "24f7c732fb4d515d41162944858009a8bc88dc765716fca92f91c9e73965363a",
+                                           "size":  10778,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_HV-AC.ace",
+                                           "sha256":  "8a6a1c7272b28bab6d37e36573e3a60ccb46344e279a73e189a0f1a4dbdd44c5",
+                                           "size":  49310,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_HV-DC.ace",
+                                           "sha256":  "a44ef34db0eadf54a432d28d7a0e98edb7d5453618d0e2a7e0a568c4e864efa1",
+                                           "size":  49310,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_HV-STOP.ace",
+                                           "sha256":  "234b2e9d80d2e2d67245118e3057385b909124aa316fd7f7e807d5492b42e66e",
+                                           "size":  3653,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_klavesnicaARR.ace",
+                                           "sha256":  "8a2d3a19e8379ecffc6a5d6dd6f80017be355ff6e807594e7a8cc036789d9c1a",
+                                           "size":  112982,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_kompresor.ace",
+                                           "sha256":  "d260b8888aa7df7e456de071d6401d210fa11b7d3adf5a4a9617782a06bf34d5",
+                                           "size":  33736,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_Kontroler-MPC.ace",
+                                           "sha256":  "088c426e3947a953ce18c19c4a36040d8d35ca0f36780355b2eb1ec1e349d805",
+                                           "size":  59617,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_kontroler.ace",
+                                           "sha256":  "86298d47ba6be8a185ccde2112eadd0b7ca890a1b4258a4963014544d4f9b424",
+                                           "size":  422022,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_LEFT.ace",
+                                           "sha256":  "3665a61e8fe51fb45ec6bd8fe4ba0be059623940716077457075ded3a6e04f14",
+                                           "size":  8558168,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_mano-951-1.ace",
+                                           "sha256":  "8ae58ab17c6181373bc6ace8f9fde5cf237a5bf0ea88500ebb6cc8010fd6cbd9",
+                                           "size":  3615,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_mano-952-1.ace",
+                                           "sha256":  "f0f5b800341effd6c677addfacd249ce931325b1ef93a0df52b55db31aeddbb3",
+                                           "size":  3953,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_man_cerna.ace",
+                                           "sha256":  "d8326571ebf444b72a96fbbe3cbc7df00dccd296dd717a430de6452badd35cee",
+                                           "size":  297068,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_man_cervena.ace",
+                                           "sha256":  "952b40619e8f547145b637a70cae0735285effdce8458666d35140dea8ad874f",
+                                           "size":  297068,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_mirel-OnOff-TCS.ace",
+                                           "sha256":  "8df56587a881bf88f2041341af46a022395e0b994acfd862eef13ffa29e9d853",
+                                           "size":  22388,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_mirel-rezim-maska-TCS.ace",
+                                           "sha256":  "11bb044b10263aea17a1663f7956c44974e432af5599f5fb2666c4092b9b1037",
+                                           "size":  17321,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_mirel-rezim-TCS.ace",
+                                           "sha256":  "aaeec581bcdb076a5bdebc3ae9e2db102d6b0739ac5300a9ae06a5e41ecd695a",
+                                           "size":  17321,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_mirel_alertspeed-TCS.ace",
+                                           "sha256":  "85a62884c019ed9855fe34a0e8cbfedea3104434ea223883f36703d8065193fa",
+                                           "size":  8837,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_mirel_LED75-TCS.ace",
+                                           "sha256":  "30c9df34f2af740e91462bd49cc7473dff8e396cb7cbc07806adfbec0f270250",
+                                           "size":  4028,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_mirel_NO_LED_maska.ace",
+                                           "sha256":  "794c10a5d6f0da18b09cf88d4ab63547b99ca6dfe4fe27123901d3e545eb668b",
+                                           "size":  1116,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_mirel_rychlost_100.ace",
+                                           "sha256":  "95a2bfb9802a3061701c949b989b14d45c885d6a7f93db7c0c85a07b689a43f2",
+                                           "size":  25080,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_mirel_rychlost_120.ace",
+                                           "sha256":  "0469530bcd753d93dce4b68cfcf4c70901c215e9d9c7f930354fa438cbafe158",
+                                           "size":  25080,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_mirel_rychlost_bp100.ace",
+                                           "sha256":  "37a50e139865e7f1302eaddae060fe2dae7cef34330580e9edf9abe345c327d6",
+                                           "size":  8837,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_mirel_rychlost_bp120.ace",
+                                           "sha256":  "174d30e3532c4015d4b5b0e6a3a149f002ee611487d9f9059fb6f0fb80bca403",
+                                           "size":  8837,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_mirel_rychlost_NZ-1.ace",
+                                           "sha256":  "d66bffe3a4b5bd91060cb7aec53212717412adc35e37aa839caaa6a694139e98",
+                                           "size":  8837,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_mirel_rychlost_NZ1.ace",
+                                           "sha256":  "bfa5d2bcebc0028f982d332c45971798cbc41b8ea331cc158385bf0208871d12",
+                                           "size":  8837,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_mirel_smer_ST1.ace",
+                                           "sha256":  "f657db7f4bff2aa25f2d2a5eadafdce02dcae858a0298449596ffb4bea52add2",
+                                           "size":  13079,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_mirel_smer_ST2.ace",
+                                           "sha256":  "0a20a9fe426d55b1b6a83f5e39d359d5270f90c09ac8dfc7ef95bf6491ce203b",
+                                           "size":  13079,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_NO.ace",
+                                           "sha256":  "857ec5d8c2c2509c12c72780627505bdf91660e857230bff56cc328014fdfc6a",
+                                           "size":  5410,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_NO_bp.ace",
+                                           "sha256":  "9e7187e5d277b6442a24c6ecc7b20a1f8cf80604ac98429f3d21179e245b0659",
+                                           "size":  11196,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_NO_modre.ace",
+                                           "sha256":  "5026b5aea9e7db15fde6c639fbd1ad280f41079703c94f7b8037801f226897ff",
+                                           "size":  2824,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_OBE-IC7p.ace",
+                                           "sha256":  "2894da548f396a3fc84abc522207b4512c6d7ecba2b881899d9ae2addd649baf",
+                                           "size":  2436454,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_OBE.ace",
+                                           "sha256":  "6fbddb32f0732cb519856c7c542c573605c3a18af7de2d5546855a4c3966851f",
+                                           "size":  2088568,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_piesok.ace",
+                                           "sha256":  "6c7b59c2d82a2de5f1e36be705318501ea0746a425dc2075c171773387f5419a",
+                                           "size":  17490,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_pistala.ace",
+                                           "sha256":  "af2fe1be68fa439bbf97a858b660f95cbe10feb4b6f960191e2b697ed59f1a48",
+                                           "size":  10778,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_prepinac-HV.ace",
+                                           "sha256":  "67f2b166cfe808a036baf126e78da77fb36f63b7b13cb3f9199ebea8b22a5665",
+                                           "size":  8378,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_prepinac-kompresorPK.ace",
+                                           "sha256":  "3651c94f0d228c05eb39537a4d69b3922e9fcf70d57f2610ac227a6593827d2a",
+                                           "size":  8887,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_prepinac-reflektor.ace",
+                                           "sha256":  "5dbaeb8a2a51871610cf4775b253ac39a9327e4839edbb252a5b41319e418379",
+                                           "size":  8991,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_prepinac-rezimJazdy.ace",
+                                           "sha256":  "92328c274ef1281c345d520041727b28975d8f074645f43849d10cb8f8dfe847",
+                                           "size":  6663,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_prepinac-riadenie.ace",
+                                           "sha256":  "a4aa4882f421134407acbeba0bf768d49a1e8e9cd4f64531aaa51824ce15b3da",
+                                           "size":  4268,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_prepinac-stierace.ace",
+                                           "sha256":  "8c1a361b6dc79b7499648acd7f6e9e92865be09b4469ca327b18a95ecc14a88e",
+                                           "size":  5466,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_prepinac-volbaVlaku.ace",
+                                           "sha256":  "28d01f4fc313ea42825629ef206e585f91f968a87f9674e826693f990fa42bff",
+                                           "size":  4891,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_prepinac-zberace.ace",
+                                           "sha256":  "7ac5e631605d0c747c7e21ba3def053afb31f6642e757085d76ed61414f0c074",
+                                           "size":  10550,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_prietokN.ace",
+                                           "sha256":  "ad32a08e07babefb944e68b609c26fb98c646f143635cbebb041a7c8de26252b",
+                                           "size":  100969,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_prietok_odlesk.ace",
+                                           "sha256":  "8c2d00d8b5e856897f6e007096578ef1f74dcfda8a438883947030f2139dcf8b",
+                                           "size":  671288,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_reflektor.ace",
+                                           "sha256":  "da43460b8af3d194cd8caebb9613e57d9054028ee4c23c9a00595bf711f8c1c5",
+                                           "size":  50368,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_RIGHT.ace",
+                                           "sha256":  "b3b7654899c8a3ff9a9ccf9a585190619272eedbfcad46b166fe9695c4e8137c",
+                                           "size":  8558168,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_roleta_L.ace",
+                                           "sha256":  "7c6aa11b6c6d32f79b2597ec3aef801290e10df5bbb275854eddef64d190ed53",
+                                           "size":  13585,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_smer.ace",
+                                           "sha256":  "7c1dd7b6ffb71be4055acadc574bc69e46fb55bbef931f3a839e7e6e11ccea8b",
+                                           "size":  136288,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_TCZ-Splash.ace",
+                                           "sha256":  "f5618eb2aca57460f83615ede97f0af75ed953bb854212dabbbcd678e652ee35",
+                                           "size":  17212,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_TL-hukacka.ace",
+                                           "sha256":  "f94933ecc5f8d5f24b6a2c338279c75f02c62943b2236123f927f2fc46fd9608",
+                                           "size":  3264,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_TL-OL2.ace",
+                                           "sha256":  "b1cf664f263d6e37fe010faad7a04164f7e5a0e121a433ab7a9ec70ce1250bde",
+                                           "size":  3924,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_TL-piesok.ace",
+                                           "sha256":  "0fc41613838f823cb386d264091ef17bfd476f60519bb43e4f48ac0646eb013c",
+                                           "size":  3902,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_TL-pistala.ace",
+                                           "sha256":  "e1dea56bfe0316840f78247859d0e77b0c69c8615288c574da04914249608592",
+                                           "size":  3141,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_WIPERS-L.ace",
+                                           "sha256":  "2745b22d5aad08dc2026808834f115528db9a90c15fd03dd4ba594d7e27d1008",
+                                           "size":  79300,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_WIPERS-R.ace",
+                                           "sha256":  "0b753d3b90009ff5803e9c0cab8866d3497880313ef2903cc0a4cf83dec7b384",
+                                           "size":  484266,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_zaverN.ace",
+                                           "sha256":  "723b771997abba242f2d5acf6b0946a33b4038b8be97223b67f6bab59a7d42ba",
+                                           "size":  101500,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_zaver_odlesk.ace",
+                                           "sha256":  "2398a79111a6fb422d9ce937fbc500ede7f72ff3fd4cefb16e4911d22a08fba5",
+                                           "size":  671288,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       },
+                                       {
+                                           "path":  "Common.cab/cab363-5cdc/Night/cab_363cdc_zberace.ace",
+                                           "sha256":  "c67030b71d5593880c72cd9afbd8b501263c55ea5907bfb68139a0feb24adf4e",
+                                           "size":  67000,
+                                           "vehicle":  false,
+                                           "known":  [
+
+                                                     ]
+                                       }
+                                   ]
+                     }
+                 ]
+}

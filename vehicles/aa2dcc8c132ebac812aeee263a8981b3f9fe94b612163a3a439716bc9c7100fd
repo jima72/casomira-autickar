@@ -1,0 +1,66 @@
+Zápisy pro displaye
+
+		TwoState (
+			Type ( NONE TWO_STATE )
+			ScreenId ( 1 )
+			IsDefault ( True )
+			ContainerGroup ( 1 )
+			Position ( 233 249.7777777778 85 80.8888888889 )
+			Graphic ( "../../common.cab/cab363-5cdc/display/zakladnaObrazovka.ace" )
+			NumFrames ( 1 1 1 )
+			Style ( PRESSED )
+			MouseControl ( 0 )
+		)
+
+Toto je zápis pro základ displaye. Má texturu přes celou obrazovku. Musí být TwoState, typ může být cokoliv, ale protože je to prostě jen textura, necháme klidně NONE.
+
+ScreenId: >> v rámci celého cvf musí být jedinečný!!
+Toto je ID obrazovky. Všechny prvky, které se mají zobrazit, pokud je tato obrazovka aktivní, musí mít toto ID zapsané v řádku ScreenContainer, vysvětlím níže.
+Není to ID obrazovky jako takové (například vectron má 3), ale prostě id toho obrázku. TOhle bude základní obrazovka, pak tam může být třeba Menu, Vlak apod.
+Každá z nich se pak definuje tímto číslem.
+Pozor! Pokud je menší než 1, bude se prvek chovat standartně. TO znamená, že pokud jsem měnící-se display, musím mít ID 1 nebo větší.
+
+IsDefault: TOhle nastavím pouze u obrazovky, která se má načíst jako defaultní po zapnutí loko.
+
+ContainerGroup: Tohle je právě důležité pokud mám víc než jeden display. ALe i když mám jen jeden display, stejně to musí být, pokud chci používat nějaká tlačítka.
+Prostě. Musí to být definováno u každého displaye. Řekněme, že pult má více než jeden display, třeba vectron.
+Tímto říkám, že tato obrazovka je součástí displaye číslo jedna. Potom jsem schopen toto zapsat i jednotlivým prvkům a tlačítkům na kterém
+displayi se mají zobrazit, popř s ním reagovat.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+		Dial (
+			Type ( SPEEDOMETER DIAL )
+			ScreenContainer ( 1 )
+			Position ( 254.25 266 6 19 )
+			Graphic ( "../../common.cab/cab363-5cdc/display/rychlomer.ace" )
+			Style ( NEEDLE )
+			ScaleRange ( 0 140 )
+			ScalePos ( 227 134 )
+			Units ( KM_PER_HOUR )
+			Pivot ( 14 )
+			DirIncrease ( 0 )
+			UpdateTime ( 0.5 )
+			Precision ( 1 )
+		)
+
+Zápis pro prvek. Jediné co se přidá, je ScreenContainer. Toto číslo koresponduje s číslem ScreenId obrazovky. Pokud obrazovka není aktivní, prvek se nezobrazí.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+		TwoState (
+			Type ( ORTS_SCREEN_BUTTON TWO_STATE )
+			ActivateScreen ( 1 )
+			ContainerGroup ( 1 )
+			Position ( 309.33333333 319.1111111111111 8.666666666666667 11.11111111111111 )
+			Graphic ( "../../common.cab/cab363-5cdc/display/IkonaZakladniObrazovka.ace" )
+			NumFrames ( 1 1 1 )
+			Style ( NONE )
+			MouseControl ( 1 )
+			Label ( "Zpět na základní obrazovku" )
+		)
+
+Nové.
+Zápis pro tlačítko, které má měnit display, nebo na něm něco dělat. Klasický TwoState, může mít i framy.
+ActivateScreen > toto tlačítko aktivuje obrazovku, která má ContainerGroup 1 a ScreenId = ActivateScreen. Více nemám k tom u dodat.
+Toto tlačítko může mít spoustu dalších parametrů, ale o tom až příště.

@@ -1,0 +1,38 @@
+KABÍNA ČDC 363.5xx (2.5.2020)
+  
+Autor: Dodo (info@msts-rw.cz)
+Fotodokumentácia: David Hájek
+Popis: 
+Plne animovaná kabína rušňovodiča s nočnou verziou a osvetlenými prístrojmi
+Obsah: 
+Kabína pre rušne cab363-5_25kV – Kabína pre striedavý systém 25kV
+Kabína pre rušne cab363-5_3kV – Kabína pre jednosmerný systém 3k
+
+Ku kabíne je potrebné stiahnuť ladenie pre ČDC 363.503. Ladenie nájdete pri konkrétnom skine.
+
+
+Inštalácia:
+Spustite inštalačný súbor a vyberte cestu k adresáru s Train Simulátorom
+__________________________________________________________________________
+3. Pre správnu funkčnosť kabíny treba nastaviť v engu zapínanie HV pomocou písmena „O“ (v engu nastavené na Automatic)
+
+	ORTSCircuitBreaker ( Manual )
+	ORTSCircuitBreakerClosingDelay ( 2s )
+	ORTSPowerOnDelay ( 3s )
+
+__________________________________________________________________________
+5. Nastavenia OR: - Roztiahnutie kabíny 2D - 0%
+                  - Rozlíšenie monitora (OR) - 1920x1080
+
+
+Licenčné podmienky: 
+Archív ani žiadny iný súbor v archíve NESMIE BYŤ POUŽITÝ V ŽIADNOM KOMERČNOM PROJEKTE (či inom projekte, ktorý je ponúknutý ostatným subjektom za nenulovou finančnú čiastku) BEZ SÚHLASU AUTORA.
+Archív ani žiadny iný súbor v archíve NESMIE BYŤ ĎALEJ ŠÍRENÝ BEZ SÚHLASU AUTORA.
+Archív ani žiadny iný súbor v archíve NESMIE BYŤ UPRAVENÝ A V TAKEJTO UPRAVENEJ PODOBE ĎALEJ ŠÍRENÝ BEZ SÚHLASU AUTORA.
+Kabína môže byť zverejná na http://www.msts-rw.cz/ v prípade uprav a zverejnenia úprav treba kontaktovať autora kabíny.
+
+Poďakovanie: Poďakovanie Patrí Dávidovi za nafotenie kabíny, Dussovi za poskytnutie fotiek a všetkým, ktorý kabínu pripomienkovali a dostala
+sa do takého štádia v akom je práve zverejnená.
+
+
+Prajem veľa šťastných kilometrov bez nehôd, porúch a pádov :)

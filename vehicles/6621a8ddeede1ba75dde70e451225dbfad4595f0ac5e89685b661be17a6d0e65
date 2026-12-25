@@ -1,0 +1,15 @@
+
+
+
+Skip (** Displej Narodni Volba **)
+		TwoState (
+			Type ( NONE TWO_STATE )
+			ScreenId ( 2 )
+			ContainerGroup ( 1 )
+			Position ( 233 249.7777777778 85 80.8888888889 )
+			Graphic ( "../../common.cab/cab363-5cdc/display/NarodniVolba.ace" )
+			NumFrames ( 1 1 1 )
+			Style ( PRESSED )
+			MouseControl ( 0 )
+		)
+

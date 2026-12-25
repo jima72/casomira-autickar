@@ -1,0 +1,25 @@
+
+
+	ORTSCruiseControl (
+		MaxForceSteps ( 100 )
+		DisableZeroForceStep ( True )
+		MaxForceSetSingleStep ( False )
+		NominalSpeedStep ( 1 )
+		UseThrottle ( False )
+		SafeSpeedForAutomaticOperationMpS ( 0.83 )
+		StartReducingSpeedDelta ( 0.10 )
+		Options ( "RegulatorManual, RegulatorAuto, RegulatorATO, SelectorNeutral, SelectorOn, SelectorStart" )
+		ControllerCruiseControlLogic ( "SpeedOnly" )
+		ControllerCruiseControlLogic ( "Full" )
+		PreciseSpeedControl ( True )
+		PowerReductionDelayPaxTrain ( 6 )
+		PowerReductionDelayCargoTrain ( 9 )
+		PowerReductionValue ( 30 )
+		PowerResumeSpeedDelta ( 0.25 )
+		MaxTrainBrakePressureDrop ( 1.5bar ) comment (** definuje pokles tlaku v hl. potrubí při aktivaci vzduchové brzdy, když začne brzdit ARR **)
+		BrakeConverterPressureEngage ( 1bar ) comment ( ** definuje "citlivost", kdy se aktivuje vzduch pro ARR, jakmile převodník překoná tuto hranici, začne si ARR pomáhat vzduchem **)
+	)
+
+comment (** odmerovani delky vlaku neni aktivni v rezimu rizeni "na ruku" **)
+DisableRestrictedSpeedWhenManualDriving ( False )
+
